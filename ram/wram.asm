@@ -73,7 +73,12 @@ wAudioSavedROMBank:: db
 wFrequencyModifier:: db
 wTempoModifier:: db
 
-	ds 13
+; Distribution state uses reserved bytes; all existing WRAM addresses stay fixed.
+; Nonzero identifies this software locally (it is not a wire protocol marker).
+wDistributionSoftware:: db
+; Zero-based index into DistributionMons.
+wDistributionMonIndex:: db
+	ds 11
 
 
 SECTION "Sprite State Data", WRAM0

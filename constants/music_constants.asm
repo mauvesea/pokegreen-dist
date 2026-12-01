@@ -7,6 +7,8 @@ ENDM
 
 	; AUDIO_1
 	audio_def 1
+	; Engine 1 routes its reserved $fe music ID to the lobby header directly.
+DEF MUSIC_KOUKAN EQU $fe
 	music_const MUSIC_PALLET_TOWN,         Music_PalletTown
 	music_const MUSIC_POKECENTER,          Music_Pokecenter
 	music_const MUSIC_GYM,                 Music_Gym

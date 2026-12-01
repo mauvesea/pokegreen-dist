@@ -55,3 +55,5 @@ INCLUDE "constants/menu_constants.asm"
 IF DEF(_RED_VC) || DEF(_GREEN_VC)
 	INCLUDE "vc/vc_constants.asm"
 ENDC
+
+INCLUDE "constants/distribution_constants.asm"

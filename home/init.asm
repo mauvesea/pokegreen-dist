@@ -96,16 +96,7 @@ Init::
 	dec a
 	ld [wUpdateSpritesEnabled], a
 
-	predef PlayIntro
-
-	call DisableLCD
-	call ClearVram
-	call GBPalNormal
-	call ClearSprites
-	ld a, LCDC_DEFAULT
-	ldh [rLCDC], a
-
-	jp PrepareTitleScreen
+	jpfar DistributionBoot
 
 ClearVram::
 	ld hl, STARTOF(VRAM)

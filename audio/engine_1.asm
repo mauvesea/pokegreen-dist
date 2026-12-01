@@ -1614,6 +1614,11 @@ Audio1_PlaySound::
 
 .playSoundCommon
 	ld a, [wSoundID]
+	; The stock header table already fills all 8-bit IDs. $fe is explicitly
+	; reserved for music above; use a direct header without shifting stock IDs.
+	cp MUSIC_KOUKAN
+	ld de, Music_Koukan
+	jr z, .loadHeader
 	ld l, a
 	ld e, a
 	ld h, 0
@@ -1624,6 +1629,7 @@ Audio1_PlaySound::
 	add hl, de
 	ld e, l
 	ld d, h
+.loadHeader
 	ld hl, wChannelCommandPointers
 	ld a, [de] ; get channel number
 	ld b, a

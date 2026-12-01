@@ -218,7 +218,8 @@ SECTION "bank10", ROMX
 
 INCLUDE "engine/menus/pokedex.asm"
 INCLUDE "engine/movie/trade.asm"
-INCLUDE "engine/movie/intro.asm"
+; Distribution startup uses the space formerly occupied by the intro.
+INCLUDE "engine/link/distribution.asm"
 INCLUDE "engine/movie/trade2.asm"
 
 

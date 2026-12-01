@@ -1,3 +1,12 @@
+# Pokémon RGBY Distribution Software
+
+This fork boots into a distribution waiting screen and prepares a gift from an
+editable catalogue. See [distribution setup and current scope](docs/distribution.md)
+for configuration, build instructions, and verification.
+
+The original disassembly information follows. Its reference checksums do not
+apply to this modified software.
+
 # Japanese Pokémon Red and Green
 
 This is a disassembly of ポケットモンスター　赤・緑.

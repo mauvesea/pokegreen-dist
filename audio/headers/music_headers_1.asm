@@ -20,3 +20,5 @@
 	audio_header Music_Routes3,       1, 2, 3, 4 ; Routes 3, 4, 5, 6, 7, 8, 9, 10, 16, 17, 18, 19, 20, 21, 22
 	audio_header Music_Routes4,       1, 2, 3, 4 ; Routes 11, 12, 13, 14, 15
 	audio_header Music_IndigoPlateau, 1, 2, 3, 4 ; Route 23, Indigo Plateau
+
+	audio_header Music_Koukan,        2, 3

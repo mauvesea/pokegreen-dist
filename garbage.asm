@@ -34,22 +34,7 @@ ENDC
 
 
 SECTION "Garbage 2", ROMX
-IF DEF(_REV0)
-	IF DEF(_RED)
-		INCBIN "garbage/rev_0/garbage_2.bin", 16
-	ENDC
-	IF DEF(_GREEN)
-		INCBIN "garbage/rev_0/garbage_2.bin"
-	ENDC
-ENDC
-IF DEF(_REV1)
-	IF DEF(_RED)
-		INCBIN "garbage/rev_1/garbage_2.bin", 16
-	ENDC
-	IF DEF(_GREEN)
-		INCBIN "garbage/rev_1/garbage_2.bin"
-	ENDC
-ENDC
+; Reclaimed unused bank padding for the distribution music/header dispatch.
 
 
 SECTION "Garbage 3", ROMX

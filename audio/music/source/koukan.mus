@@ -1,0 +1,403 @@
+	;
+	;	Koukan
+	;
+	;	Converting on Fri Aug 24 19:44:47 1990
+	;
+	;				by ver 1.02
+	;
+
+		public Koukan1
+		public Koukan2
+		public Koukan3
+		public Koukan4
+
+;----------------------------------------
+Koukan1
+;----------------------------------------
+
+		speed 00 90
+		vol 77
+
+		init c c3
+		tempo 16		r
+					r
+					r
+					r
+					r
+					r
+					r
+					r
+					r
+					r
+					r
+					r
+					r
+					r
+					r
+					r
+
+	end
+
+;----------------------------------------
+Koukan2
+;----------------------------------------
+
+; P2-1
+		init c d3
+		tempo 1 	oct 4	e
+					r
+					g#
+					r
+					f#
+					r
+					a
+					g#
+		tempo 8 		r
+; P2-2
+		tempo 1 		d#
+					r
+					f#
+					r
+					e
+					r
+					g#
+					f#
+		tempo 4 		r
+		tempo 2 	oct 5	b
+					r
+; P2-3
+		tempo 1 	oct 4	c#
+					r
+					d#
+					r
+					e
+					f#
+		tempo 2 		r
+		tempo 1 		c#
+					r
+					d#
+					r
+					e
+					f#
+		tempo 2 		r
+; P2-4
+		tempo 4 		f#
+					e
+		tempo 1 		f#
+					g#
+					r
+					f#
+					r
+		tempo 2 		d#
+		tempo 1 		r
+; P2-5
+					e
+					r
+					g#
+					r
+					f#
+					r
+					a
+					g#
+		tempo 4 		r
+		tempo 2 		e
+					r
+; P2-6
+		tempo 1 		d#
+					r
+					f#
+					r
+					e
+					r
+					g#
+					f#
+		tempo 8 		r
+; P2-7
+		tempo 1 		c#
+					r
+					d#
+					r
+					e
+					f#
+		tempo 2 		r
+		tempo 1 		c#
+					r
+					d#
+					r
+					e
+					f#
+		tempo 2 		r
+; P2-8
+		tempo 4 		f#
+					e
+		tempo 1 		f#
+					g#
+					r
+					b
+					r
+		tempo 2 		f#
+		tempo 1 		r
+; P2-9
+		tempo 2 		c#
+					r
+					d#
+					r
+					e
+					r
+					g#
+					r
+; P2-10
+		tempo 8 		d#
+		tempo 2 		r
+					e
+					d#
+					c#
+; P2-11
+				oct 5	b
+					r
+				oct 4	c#
+					r
+					d#
+					r
+					f#
+					r
+; P2-12
+		tempo 8 		c#
+		tempo 2 		r
+					d#
+					c#
+				oct 5	b
+; P2-13
+					a
+					g#
+					a
+		tempo 1 		g#
+					f#
+		tempo 8 		r
+; P2-14
+		tempo 2 		b
+					a#
+					b
+		tempo 1 		a
+					g#
+		tempo 4 		r
+		tempo 2 		g#
+					r
+; P2-15
+					f#
+					f
+					f#
+					g#
+					a
+					e
+					c#
+					e
+; P2-16
+					f#
+		tempo 6 		r
+		tempo 2 		d#
+		tempo 6 		r
+
+	end
+
+;----------------------------------------
+Koukan3
+;----------------------------------------
+
+; P3-1
+		init c 10
+		tempo 1 	oct 2	e
+					r
+				oct 3	b
+					r
+				oct 2	c#
+					r
+				oct 3	b
+				oct 2	e
+		tempo 4 		r
+		tempo 2 		e
+					r
+; P3-2
+		tempo 1 		d#
+					r
+				oct 3	b
+					r
+				oct 2	c#
+					r
+				oct 3	b
+				oct 2	d#
+		tempo 8 		r
+; P3-3
+		tempo 1 		c#
+					r
+					d#
+					r
+					c#
+				oct 3	b
+		tempo 2 		r
+		tempo 1 	oct 2	c#
+					r
+					d#
+					r
+					c#
+				oct 3	b
+		tempo 2 		r
+; P3-4
+		tempo 4 	oct 2	d#
+					c#
+		tempo 1 		d#
+					e
+					r
+					f#
+					r
+		tempo 2 	oct 3	b
+		tempo 1 		r
+; P3-5
+				oct 2	e
+					r
+				oct 3	b
+					r
+				oct 2	c#
+					r
+				oct 3	b
+				oct 2	e
+		tempo 8 		r
+; P3-6
+		tempo 1 		d#
+					r
+				oct 3	b
+					r
+				oct 2	c#
+					r
+				oct 3	b
+				oct 2	d#
+		tempo 4 		r
+		tempo 2 	oct 3	b
+					r
+; P3-7
+		tempo 1 	oct 2	c#
+					r
+					d#
+					r
+					c#
+				oct 3	b
+		tempo 2 		r
+		tempo 1 	oct 2	c#
+					r
+					d#
+					r
+					e
+					f#
+		tempo 2 		r
+; P3-8
+		tempo 4 		f#
+					e
+		tempo 1 		f#
+					g#
+					r
+					f#
+					r
+		tempo 2 		d#
+		tempo 3 		r
+; P3-9 --- tied
+		tempo 2 	oct 3	a
+					r
+					b
+					r
+				oct 2	c#
+					r
+					e
+; P3-10
+		tempo 8 		f#
+		tempo 2 		r
+					e
+					d#
+					c#
+					r
+; P3-11 --- tied
+				oct 3	g#
+					r
+					a
+					r
+					b
+					r
+				oct 2	d#
+; P3-12
+		tempo 8 		e
+		tempo 2 		r
+					d#
+					c#
+					d#
+; P3-13
+				oct 3	a
+					g#
+					a
+		tempo 1 		a#
+					b
+		tempo 4 		r
+		tempo 2 		f#
+					r
+; P3-14
+					b
+					a#
+					b
+		tempo 1 	oct 2	c
+					c#
+		tempo 8 		r
+; P3-15
+		tempo 2 	oct 3	f#
+					f
+					f#
+					g#
+					a
+				oct 2	e
+					d#
+					c#
+; P3-16
+				oct 3	b
+		tempo 6 		r
+		tempo 2 		b
+		tempo 6 		r
+
+	end
+
+;----------------------------------------
+Koukan4
+;----------------------------------------
+
+		init c 
+; P4-1 -
+		tempo 16		r
+; P4-2 -
+					r
+; P4-3 -
+					r
+; P4-4 -
+					r
+; P4-5 -
+					r
+; P4-6 -
+					r
+; P4-7 -
+					r
+; P4-8 -
+					r
+; P4-9 -
+					r
+; P4-10 -
+					r
+; P4-11 -
+					r
+; P4-12 -
+					r
+; P4-13 -
+					r
+; P4-14 -
+					r
+; P4-15 -
+					r
+; P4-16 -
+					r
+
+	end
+
